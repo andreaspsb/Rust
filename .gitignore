@@ -1,0 +1,16 @@
+# Artefatos de build do Cargo
+target/
+
+# Lock file (manter para binários, ignorar para bibliotecas)
+# Cargo.lock
+
+# Arquivos de backup
+*.rs.bk
+*.orig
+
+# Jupyter / evcxr
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
